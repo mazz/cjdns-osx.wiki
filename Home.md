@@ -1,4 +1,12 @@
 Welcome to the cjdns-osx wiki!
+# 2016-02-15
+After some furious weekend coding I've gotten to the milestone where cjdroute is bootstrapped to the OS X application. There are a couple errors I've noticed in the log that I'd like to pass by the IRC channel but so far so good. I even added a welcome screen:
+
+![Welcome to cjdroute](http://i.imgur.com/3jq3BG0.png)
+
+The next task will be to clear-up the log errors and then show session/peer stats in the status bar item. Currently it just shows 'cjdns':
+
+![cjdns](http://i.imgur.com/fpXpO2A.png)
 
 ## Versioning
 - the app will always be the same version as cjdroute(i.e. 17.3)
